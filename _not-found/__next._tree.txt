@@ -1,4 +1,4 @@
-:HL["/forma-studio-site/_next/static/css/f65d99ddbd72fcf2.css","style"]
+:HL["/forma-studio-site/_next/static/css/9aaba05d28739e83.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"6_dhlrzjPrOD0ewnv1x7B","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-aN4szc_0G5x9GvxAXQ4B","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
