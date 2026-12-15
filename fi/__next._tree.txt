@@ -1,5 +1,5 @@
-:HL["/forma-studio-site/_next/static/css/f0e4ad46b9427d48.css","style"]
+:HL["/forma-studio-site/_next/static/css/561270dd0bc896eb.css","style"]
 :HL["/forma-studio-site/_next/static/css/212d08d4225bce35.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"fi","h":112,"c":"$Q2"}]]
-0:{"b":"uFq_EXsLmcdBnT0S8eVgj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"RGY02wymYSJDTzfbZI1u1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
